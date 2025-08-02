@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendas Realme Julho 2025</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Vendas Realme</h1>
+        <p>Vendas Realme Julho 2025</p>
+    </header>
+
+    <div class="dashboard-container">
+        <div class="summary-container">
+            <div class="card summary-card">
+                <h2>Resumo das Vendas</h2>
+                <p>Total de Itens Vendidos: <span id="totalVendas"></span></p>
+            </div>
+            </div>
+
+        <div class="card chart-card">
+            <h2>Quantidade de Vendas por Produto</h2>
+            <div class="chart-content">
+                <canvas id="barChart"></canvas>
+            </div>
+        </div>
+
+        <div class="card chart-card">
+            <h2>Participação nas Vendas (%)</h2>
+            <div class="chart-content">
+                <canvas id="pieChart"></canvas>
+            </div>
+        </div>
+
+        <div class="card table-card">
+            <h2>Detalhes das Vendas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Produto</th>
+                        <th>Quantidade</th>
+                        <th>Participação (%)</th>
+                    </tr>
+                </thead>
+                <tbody id="salesTableBody">
+                    </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
